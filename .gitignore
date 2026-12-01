@@ -12,3 +12,8 @@ _to_delete/
 
 # Claude 인계 메모 (공개 불필요)
 chalkak-handoff.md
+
+# 영상·임시 파일
+*.mp4
+*.mov
+usertest.html
